@@ -1,0 +1,16 @@
+﻿order_id,order_date,customer_id,product_id,quantity,unit_price_inr,amount_inr,status,payment_method,city,audit_row,audit_errors
+ORD-100008,2026-09-24,,P009,3,849,2547,delivered,card,Pune,9,missing customer_id
+ORD-100013,2026-10-17,C0115,P013,1,2799,2799,delivered,card,Bengaluru,14,duplicate order_id
+ORD-100024,2026-07-16,C0070,P008,2,1299,,delivered,netbanking,Hyderabad,25,missing amount_inr
+ORD-100042,2026-07-20,C0051,P012,1,399,-399,processing,card,Jaipur,43,amount_inr must be positive | amount mismatch (expected INR 399.00)
+ORD-100059,2026-08-29,C0035,P005,0,1199,0,delivered,card,Bengaluru,60,quantity must be positive | amount_inr must be positive
+ORD-100013,2026-10-17,C0115,P013,1,2799,2799,delivered,card,Bengaluru,62,duplicate order_id
+ORD-100078,31-09-2026,C0055,P002,2,899,1798,cancelled,card,Pune,80,invalid order_date
+ORD-100091,2026/10/05,C0012,P006,1,449,449,delivered,netbanking,Chennai,93,invalid order_date
+ORD-100105,2026-10-05,C0043,P009,2,849,1698,Deliverd,cod,Mumbai,107,unknown status Deliverd
+ORD-100132,2026-08-14,C0042,P012,2,399,798,pending_payment,card,Bengaluru,134,unknown status pending_payment
+ORD-100151,2026-08-22,C0032,P003,2,2499,5098,delivered,card,Noida,153,amount mismatch (expected INR 4998.00)
+ORD-100178,2026-09-25,C0035,P012,1,399,399,delivered,,Bengaluru,180,missing payment_method
+ORD-100200,2027-03-01,C0068,P009,1,849,849,delivered,card,Delhi,202,future order_date
+ORD-100201,2026-09-04,C0031,P002,1,899,899,delivered,card,Gurugram,203,duplicate order_id
+ORD-100201,2026-09-04,C0031,P002,1,899,899,delivered,card,Gurugram,253,duplicate order_id
