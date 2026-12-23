@@ -1,0 +1,24 @@
+# Python and virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Tests and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Shop exports and generated reports
+*.csv
+reports/
+report.json
